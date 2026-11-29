@@ -1,6 +1,6 @@
 # Halo, saya Muhammad Fadhil Aslam 👋
 
-Mahasiswa D3 Rekayasa Perangkat Lunak Aplikasi di Universitas Telkom yang berfokus pada pengembangan aplikasi **Android**, **Full-Stack Web**, dan **Workflow Automation**. Sedang mengarahkan karier sebagai Mobile / Software Engineer menuju peran Tech Lead.
+Mahasiswa D3 Rekayasa Perangkat Lunak Aplikasi di Universitas Telkom yang berfokus pada pengembangan aplikasi **Android**, dan **Workflow Automation**. Sedang mengarahkan karier sebagai Mobile / Software Engineer menuju peran Tech Lead.
 
 ### Keahlian Utama
 - **Mobile:** Kotlin, Jetpack Compose, Room, DataStore, WorkManager

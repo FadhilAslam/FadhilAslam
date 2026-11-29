@@ -4,7 +4,7 @@ Mahasiswa D3 Rekayasa Perangkat Lunak Aplikasi di Universitas Telkom yang berfok
 
 ### Keahlian Utama
 - **Mobile:** Kotlin, Jetpack Compose, Room, DataStore, WorkManager
-- **Web & Backend:** Next.js, Supabase, PostgreSQL
+- **Web:** Next.js, Supabase, PostgreSQL
 - **Automation & Scripting:** n8n, WhatsApp API (WAHA), Python (OpenCV, Pytesseract)
 - **Tools:** Android Studio, Git, GitHub, Figma
 
